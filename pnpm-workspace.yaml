@@ -1,0 +1,16 @@
+allowBuilds:
+  '@scarf/scarf': false
+  '@swc/core': false
+  esbuild: true
+  msgpackr-extract: false
+  workerd: true
+minimumReleaseAgeExclude:
+  - '@prisma/composer-cli@0.47.0'
+  - '@prisma/composer-prisma-cloud@0.47.0'
+  - '@prisma/composer@0.47.0'
+  - '@prisma/orm-family-sql@8.0.1'
+  - '@prisma/orm-framework@8.0.1'
+  - '@prisma/orm-postgres@8.0.1'
+  - '@prisma/orm-target-postgres@8.0.1'
+  - '@prisma/orm-toolchain@8.0.1'
+  - prisma@8.0.1

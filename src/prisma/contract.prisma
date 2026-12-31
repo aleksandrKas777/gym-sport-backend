@@ -1,0 +1,15 @@
+// use prisma-8
+
+capabilities {
+  +postgres18
+  +postgresDriver
+}
+
+model Category {
+  id        Int                @id @default(autoincrement())
+  title     String             @unique
+  description String?
+  createdAt temporal.CreatedAt
+  updatedAt temporal.UpdatedAt
+}
+
